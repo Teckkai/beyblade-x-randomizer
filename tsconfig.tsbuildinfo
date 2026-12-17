@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/deckcard.tsx","./src/components/slotreel.tsx","./src/utils/randomizer.ts","./src/utils/sound.ts"],"version":"5.9.3"}

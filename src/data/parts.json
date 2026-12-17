@@ -1,0 +1,1548 @@
+{
+  "blades": [
+    {
+      "id": "blade-aero-pegasus",
+      "name": "Aero Pegasus",
+      "series": "UX",
+      "image": "parts/blade/aero-pegasus.webp"
+    },
+    {
+      "id": "blade-bear-scratch",
+      "name": "Bear Scratch",
+      "series": "BX",
+      "image": "parts/blade/bear-scratch.webp"
+    },
+    {
+      "id": "blade-bison-burrow",
+      "name": "Bison Burrow",
+      "series": "BX",
+      "image": "parts/blade/bison-burrow.webp"
+    },
+    {
+      "id": "blade-black-shell",
+      "name": "Black Shell",
+      "series": "BX",
+      "image": "parts/blade/black-shell.webp"
+    },
+    {
+      "id": "blade-bullet-griffon",
+      "name": "Bullet Griffon",
+      "series": "BX",
+      "image": "parts/blade/bullet-griffon.webp"
+    },
+    {
+      "id": "blade-bumblebee",
+      "name": "Bumblebee",
+      "series": "COLLAB",
+      "image": "parts/blade/bumblebee.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-captain-america",
+      "name": "Captain America",
+      "series": "COLLAB",
+      "image": "parts/blade/captain-america.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-chewbacca",
+      "name": "Chewbacca",
+      "series": "COLLAB",
+      "image": "parts/blade/chewbacca.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-clock-mirage",
+      "name": "Clock Mirage",
+      "series": "UX",
+      "image": "parts/blade/clock-mirage.webp",
+      "simpleRatchetOnly": true
+    },
+    {
+      "id": "blade-cobalt-dragoon",
+      "name": "Cobalt Dragoon",
+      "series": "BX",
+      "image": "parts/blade/cobalt-dragoon.webp"
+    },
+    {
+      "id": "blade-cobalt-drake",
+      "name": "Cobalt Drake",
+      "series": "BX",
+      "image": "parts/blade/cobalt-drake.webp"
+    },
+    {
+      "id": "blade-crimson-garuda",
+      "name": "Crimson Garuda",
+      "series": "BX",
+      "image": "parts/blade/crimson-garuda.webp"
+    },
+    {
+      "id": "blade-croco-crunch",
+      "name": "Croco Crunch",
+      "series": "BX",
+      "image": "parts/blade/croco-crunch.webp"
+    },
+    {
+      "id": "blade-darth-vader",
+      "name": "Darth Vader",
+      "series": "COLLAB",
+      "image": "parts/blade/darth-vader.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-draciel-shield",
+      "name": "Draciel Shield",
+      "series": "BX",
+      "image": "parts/blade/draciel-shield.webp",
+      "subSeries": "X-Over"
+    },
+    {
+      "id": "blade-dragoon-storm",
+      "name": "Dragoon Storm",
+      "series": "BX",
+      "image": "parts/blade/dragoon-storm.webp",
+      "subSeries": "X-Over"
+    },
+    {
+      "id": "blade-dran-buster",
+      "name": "Dran Buster",
+      "series": "UX",
+      "image": "parts/blade/dran-buster.webp"
+    },
+    {
+      "id": "blade-dran-dagger",
+      "name": "Dran Dagger",
+      "series": "BX",
+      "image": "parts/blade/dran-dagger.webp"
+    },
+    {
+      "id": "blade-dran-strike",
+      "name": "Dran Strike",
+      "series": "BX",
+      "image": "parts/blade/dran-strike.webp"
+    },
+    {
+      "id": "blade-dran-sword-2-0",
+      "name": "Dran Sword 2.0",
+      "series": "BX",
+      "image": "parts/blade/dran-sword-2-0.webp"
+    },
+    {
+      "id": "blade-dran-sword",
+      "name": "Dran Sword",
+      "series": "BX",
+      "image": "parts/blade/dran-sword.webp"
+    },
+    {
+      "id": "blade-dranzer-spiral",
+      "name": "Dranzer Spiral",
+      "series": "BX",
+      "image": "parts/blade/dranzer-spiral.webp",
+      "subSeries": "X-Over"
+    },
+    {
+      "id": "blade-driger-slash",
+      "name": "Driger Slash",
+      "series": "BX",
+      "image": "parts/blade/driger-slash.webp",
+      "subSeries": "X-Over"
+    },
+    {
+      "id": "blade-general-grievous",
+      "name": "General Grievous",
+      "series": "COLLAB",
+      "image": "parts/blade/general-grievous.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-ghost-circle",
+      "name": "Ghost Circle",
+      "series": "UX",
+      "image": "parts/blade/ghost-circle.webp"
+    },
+    {
+      "id": "blade-glory-valkyrie",
+      "name": "Glory Valkyrie",
+      "series": "BX",
+      "image": "parts/blade/glory-valkyrie.webp"
+    },
+    {
+      "id": "blade-goat-tackle",
+      "name": "Goat Tackle",
+      "series": "BX",
+      "image": "parts/blade/goat-tackle.webp"
+    },
+    {
+      "id": "blade-golem-rock",
+      "name": "Golem Rock",
+      "series": "UX",
+      "image": "parts/blade/golem-rock.webp"
+    },
+    {
+      "id": "blade-green-goblin",
+      "name": "Green Goblin",
+      "series": "COLLAB",
+      "image": "parts/blade/green-goblin.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-grogu",
+      "name": "Grogu",
+      "series": "COLLAB",
+      "image": "parts/blade/grogu.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-heaven-s-ring",
+      "name": "Heaven's Ring",
+      "series": "BX",
+      "image": "parts/blade/heaven-s-ring.webp"
+    },
+    {
+      "id": "blade-hells-chain",
+      "name": "Hells Chain",
+      "series": "BX",
+      "image": "parts/blade/hells-chain.webp"
+    },
+    {
+      "id": "blade-hells-hammer",
+      "name": "Hells Hammer",
+      "series": "UX",
+      "image": "parts/blade/hells-hammer.webp"
+    },
+    {
+      "id": "blade-hells-nether",
+      "name": "Hells Nether",
+      "series": "BX",
+      "image": "parts/blade/hells-nether.webp"
+    },
+    {
+      "id": "blade-hells-scythe-2-0",
+      "name": "Hells Scythe 2.0",
+      "series": "BX",
+      "image": "parts/blade/hells-scythe-2-0.webp"
+    },
+    {
+      "id": "blade-hells-scythe",
+      "name": "Hells Scythe",
+      "series": "BX",
+      "image": "parts/blade/hells-scythe.webp"
+    },
+    {
+      "id": "blade-horus-shatter",
+      "name": "Horus Shatter",
+      "series": "BX",
+      "image": "parts/blade/horus-shatter.webp"
+    },
+    {
+      "id": "blade-impact-drake",
+      "name": "Impact Drake",
+      "series": "UX",
+      "image": "parts/blade/impact-drake.webp"
+    },
+    {
+      "id": "blade-ironman",
+      "name": "Ironman",
+      "series": "COLLAB",
+      "image": "parts/blade/ironman.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-knight-lance",
+      "name": "Knight Lance",
+      "series": "BX",
+      "image": "parts/blade/knight-lance.webp"
+    },
+    {
+      "id": "blade-knight-mail",
+      "name": "Knight Mail",
+      "series": "UX",
+      "image": "parts/blade/knight-mail.webp"
+    },
+    {
+      "id": "blade-knight-shield-2-0",
+      "name": "Knight Shield 2.0",
+      "series": "BX",
+      "image": "parts/blade/knight-shield-2-0.webp"
+    },
+    {
+      "id": "blade-knight-shield",
+      "name": "Knight Shield",
+      "series": "BX",
+      "image": "parts/blade/knight-shield.webp"
+    },
+    {
+      "id": "blade-leon-claw",
+      "name": "Leon Claw",
+      "series": "BX",
+      "image": "parts/blade/leon-claw.webp"
+    },
+    {
+      "id": "blade-leon-crest",
+      "name": "Leon Crest",
+      "series": "UX",
+      "image": "parts/blade/leon-crest.webp"
+    },
+    {
+      "id": "blade-lightning-l-drago-rapid",
+      "name": "Lightning L-Drago (Rapid)",
+      "series": "BX",
+      "image": "parts/blade/lightning-l-drago-rapid.webp",
+      "subSeries": "X-Over"
+    },
+    {
+      "id": "blade-lightning-l-drago-upper",
+      "name": "Lightning L-Drago (Upper)",
+      "series": "BX",
+      "image": "parts/blade/lightning-l-drago-upper.webp",
+      "subSeries": "X-Over"
+    },
+    {
+      "id": "blade-luke-skywalker",
+      "name": "Luke Skywalker",
+      "series": "COLLAB",
+      "image": "parts/blade/luke-skywalker.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-luster-dragoon",
+      "name": "Luster Dragoon",
+      "series": "BX",
+      "image": "parts/blade/luster-dragoon.webp"
+    },
+    {
+      "id": "blade-mammoth-tusk",
+      "name": "Mammoth Tusk",
+      "series": "BX",
+      "image": "parts/blade/mammoth-tusk.webp"
+    },
+    {
+      "id": "blade-megatron",
+      "name": "Megatron",
+      "series": "COLLAB",
+      "image": "parts/blade/megatron.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-meteor-dragoon",
+      "name": "Meteor Dragoon",
+      "series": "UX",
+      "image": "parts/blade/meteor-dragoon.webp"
+    },
+    {
+      "id": "blade-miles-morales",
+      "name": "Miles Morales",
+      "series": "COLLAB",
+      "image": "parts/blade/miles-morales.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-moff-gideon",
+      "name": "Moff Gideon",
+      "series": "COLLAB",
+      "image": "parts/blade/moff-gideon.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-mosasaurus",
+      "name": "Mosasaurus",
+      "series": "COLLAB",
+      "image": "parts/blade/mosasaurus.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-mummy-curse",
+      "name": "Mummy Curse",
+      "series": "UX",
+      "image": "parts/blade/mummy-curse.webp"
+    },
+    {
+      "id": "blade-obi-wan-kenobi",
+      "name": "Obi-Wan Kenobi",
+      "series": "COLLAB",
+      "image": "parts/blade/obi-wan-kenobi.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-optimus-primal",
+      "name": "Optimus Primal",
+      "series": "COLLAB",
+      "image": "parts/blade/optimus-primal.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-optimus-prime",
+      "name": "Optimus Prime",
+      "series": "COLLAB",
+      "image": "parts/blade/optimus-prime.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-orochi-cluster",
+      "name": "Orochi Cluster",
+      "series": "UX",
+      "image": "parts/blade/orochi-cluster.webp"
+    },
+    {
+      "id": "blade-phoenix-feather",
+      "name": "Phoenix Feather",
+      "series": "BX",
+      "image": "parts/blade/phoenix-feather.webp"
+    },
+    {
+      "id": "blade-phoenix-rudder",
+      "name": "Phoenix Rudder",
+      "series": "UX",
+      "image": "parts/blade/phoenix-rudder.webp"
+    },
+    {
+      "id": "blade-phoenix-wing",
+      "name": "Phoenix Wing",
+      "series": "BX",
+      "image": "parts/blade/phoenix-wing.webp"
+    },
+    {
+      "id": "blade-ptera-swing",
+      "name": "Ptera Swing",
+      "series": "BX",
+      "image": "parts/blade/ptera-swing.webp"
+    },
+    {
+      "id": "blade-quetzalcoatlus",
+      "name": "Quetzalcoatlus",
+      "series": "COLLAB",
+      "image": "parts/blade/quetzalcoatlus.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-red-hulk",
+      "name": "Red Hulk",
+      "series": "COLLAB",
+      "image": "parts/blade/red-hulk.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-rhino-horn",
+      "name": "Rhino Horn",
+      "series": "BX",
+      "image": "parts/blade/rhino-horn.webp"
+    },
+    {
+      "id": "blade-rock-leone",
+      "name": "Rock Leone",
+      "series": "BX",
+      "image": "parts/blade/rock-leone.webp",
+      "subSeries": "X-Over"
+    },
+    {
+      "id": "blade-samurai-calibur",
+      "name": "Samurai Calibur",
+      "series": "BX",
+      "image": "parts/blade/samurai-calibur.webp"
+    },
+    {
+      "id": "blade-samurai-saber",
+      "name": "Samurai Saber",
+      "series": "UX",
+      "image": "parts/blade/samurai-saber.webp"
+    },
+    {
+      "id": "blade-samurai-steel",
+      "name": "Samurai Steel",
+      "series": "BX",
+      "image": "parts/blade/samurai-steel.webp"
+    },
+    {
+      "id": "blade-scorpio-spear",
+      "name": "Scorpio Spear",
+      "series": "UX",
+      "image": "parts/blade/scorpio-spear.webp"
+    },
+    {
+      "id": "blade-shark-edge",
+      "name": "Shark Edge",
+      "series": "BX",
+      "image": "parts/blade/shark-edge.webp"
+    },
+    {
+      "id": "blade-shark-gill",
+      "name": "Shark Gill",
+      "series": "BX",
+      "image": "parts/blade/shark-gill.webp"
+    },
+    {
+      "id": "blade-shark-scale",
+      "name": "Shark Scale",
+      "series": "UX",
+      "image": "parts/blade/shark-scale.webp"
+    },
+    {
+      "id": "blade-shelter-drake",
+      "name": "Shelter Drake",
+      "series": "BX",
+      "image": "parts/blade/shelter-drake.webp"
+    },
+    {
+      "id": "blade-shinobi-knife",
+      "name": "Shinobi Knife",
+      "series": "BX",
+      "image": "parts/blade/shinobi-knife.webp"
+    },
+    {
+      "id": "blade-shinobi-shadow",
+      "name": "Shinobi Shadow",
+      "series": "UX",
+      "image": "parts/blade/shinobi-shadow.webp"
+    },
+    {
+      "id": "blade-shockwave",
+      "name": "Shockwave",
+      "series": "COLLAB",
+      "image": "parts/blade/shockwave.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-siegsuperion",
+      "name": "Siegsuperion",
+      "series": "BX",
+      "image": "parts/blade/siegsuperion.webp"
+    },
+    {
+      "id": "blade-silver-wolf",
+      "name": "Silver Wolf",
+      "series": "UX",
+      "image": "parts/blade/silver-wolf.webp"
+    },
+    {
+      "id": "blade-sphinx-cowl",
+      "name": "Sphinx Cowl",
+      "series": "BX",
+      "image": "parts/blade/sphinx-cowl.webp"
+    },
+    {
+      "id": "blade-spiderman",
+      "name": "Spiderman",
+      "series": "COLLAB",
+      "image": "parts/blade/spiderman.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-spinosaurus",
+      "name": "Spinosaurus",
+      "series": "COLLAB",
+      "image": "parts/blade/spinosaurus.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-starscream",
+      "name": "Starscream",
+      "series": "COLLAB",
+      "image": "parts/blade/starscream.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-storm-pegasis",
+      "name": "Storm Pegasis",
+      "series": "BX",
+      "image": "parts/blade/storm-pegasis.webp",
+      "subSeries": "X-Over"
+    },
+    {
+      "id": "blade-storm-spriggan",
+      "name": "Storm Spriggan",
+      "series": "BX",
+      "image": "parts/blade/storm-spriggan.webp",
+      "subSeries": "X-Over"
+    },
+    {
+      "id": "blade-stormtrooper",
+      "name": "Stormtrooper",
+      "series": "COLLAB",
+      "image": "parts/blade/stormtrooper.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-t-rex",
+      "name": "T-Rex",
+      "series": "COLLAB",
+      "image": "parts/blade/t-rex.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-thanos",
+      "name": "Thanos",
+      "series": "COLLAB",
+      "image": "parts/blade/thanos.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-the-mandalorian",
+      "name": "The Mandalorian",
+      "series": "COLLAB",
+      "image": "parts/blade/the-mandalorian.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-tricera-press",
+      "name": "Tricera Press",
+      "series": "BX",
+      "image": "parts/blade/tricera-press.webp"
+    },
+    {
+      "id": "blade-tricera-spiky",
+      "name": "Tricera Spiky",
+      "series": "BX",
+      "image": "parts/blade/tricera-spiky.webp"
+    },
+    {
+      "id": "blade-tyranno-beat",
+      "name": "Tyranno Beat",
+      "series": "BX",
+      "image": "parts/blade/tyranno-beat.webp"
+    },
+    {
+      "id": "blade-tyranno-roar",
+      "name": "Tyranno Roar",
+      "series": "BX",
+      "image": "parts/blade/tyranno-roar.webp"
+    },
+    {
+      "id": "blade-unicorn-sting",
+      "name": "Unicorn Sting",
+      "series": "BX",
+      "image": "parts/blade/unicorn-sting.webp"
+    },
+    {
+      "id": "blade-vanish-lucifer",
+      "name": "Vanish Lucifer",
+      "series": "BX",
+      "image": "parts/blade/vanish-lucifer.webp",
+      "subSeries": "X-Over"
+    },
+    {
+      "id": "blade-venom",
+      "name": "Venom",
+      "series": "COLLAB",
+      "image": "parts/blade/venom.webp",
+      "subSeries": "Collab"
+    },
+    {
+      "id": "blade-victory-valkyrie",
+      "name": "Victory Valkyrie",
+      "series": "BX",
+      "image": "parts/blade/victory-valkyrie.webp",
+      "subSeries": "X-Over"
+    },
+    {
+      "id": "blade-viper-tail",
+      "name": "Viper Tail",
+      "series": "BX",
+      "image": "parts/blade/viper-tail.webp"
+    },
+    {
+      "id": "blade-weiss-tiger",
+      "name": "Weiss Tiger",
+      "series": "BX",
+      "image": "parts/blade/weiss-tiger.webp"
+    },
+    {
+      "id": "blade-whale-wave",
+      "name": "Whale Wave",
+      "series": "BX",
+      "image": "parts/blade/whale-wave.webp"
+    },
+    {
+      "id": "blade-wizard-arrow-2-0",
+      "name": "Wizard Arrow 2.0",
+      "series": "BX",
+      "image": "parts/blade/wizard-arrow-2-0.webp"
+    },
+    {
+      "id": "blade-wizard-arrow",
+      "name": "Wizard Arrow",
+      "series": "BX",
+      "image": "parts/blade/wizard-arrow.webp"
+    },
+    {
+      "id": "blade-wizard-rod",
+      "name": "Wizard Rod",
+      "series": "UX",
+      "image": "parts/blade/wizard-rod.webp"
+    },
+    {
+      "id": "blade-wyvern-gale",
+      "name": "Wyvern Gale",
+      "series": "BX",
+      "image": "parts/blade/wyvern-gale.webp"
+    },
+    {
+      "id": "blade-wyvern-hover",
+      "name": "Wyvern Hover",
+      "series": "UX",
+      "image": "parts/blade/wyvern-hover.webp"
+    },
+    {
+      "id": "blade-xeno-xcalibur",
+      "name": "Xeno Xcalibur",
+      "series": "BX",
+      "image": "parts/blade/xeno-xcalibur.webp",
+      "subSeries": "X-Over"
+    },
+    {
+      "id": "blade-cx-dran-brave-s",
+      "name": "Dran Brave S",
+      "series": "CX",
+      "subSeries": "Stock CX",
+      "cxParts": "Dran \u2022 Brave \u2022 Slash",
+      "image": "parts/blade/cx-dran-brave-s.webp"
+    },
+    {
+      "id": "blade-cx-wizard-arc-r",
+      "name": "Wizard Arc R",
+      "series": "CX",
+      "subSeries": "Stock CX",
+      "cxParts": "Wizard \u2022 Arc \u2022 Round",
+      "image": "parts/blade/cx-wizard-arc-r.webp"
+    },
+    {
+      "id": "blade-cx-perseus-dark-b",
+      "name": "Perseus Dark B",
+      "series": "CX",
+      "subSeries": "Stock CX",
+      "cxParts": "Perseus \u2022 Dark \u2022 Bumper",
+      "image": "parts/blade/cx-perseus-dark-b.webp"
+    },
+    {
+      "id": "blade-cx-hells-reaper-t",
+      "name": "Hells Reaper T",
+      "series": "CX",
+      "subSeries": "Stock CX",
+      "cxParts": "Hells \u2022 Reaper \u2022 Turn",
+      "image": "parts/blade/cx-hells-reaper-t.webp"
+    },
+    {
+      "id": "blade-cx-rhino-reaper-c",
+      "name": "Rhino Reaper C",
+      "series": "CX",
+      "subSeries": "Stock CX",
+      "cxParts": "Rhino \u2022 Reaper \u2022 Charge",
+      "image": "parts/blade/cx-rhino-reaper-c.webp"
+    },
+    {
+      "id": "blade-cx-fox-brush-j",
+      "name": "Fox Brush J",
+      "series": "CX",
+      "subSeries": "Stock CX",
+      "cxParts": "Fox \u2022 Brush \u2022 Jaggy",
+      "image": "parts/blade/cx-fox-brush-j.webp"
+    },
+    {
+      "id": "blade-cx-pegasus-blast-a",
+      "name": "Pegasus Blast A",
+      "series": "CX",
+      "subSeries": "Stock CX",
+      "cxParts": "Pegasus \u2022 Blast \u2022 Assault",
+      "image": "parts/blade/cx-pegasus-blast-a.webp"
+    },
+    {
+      "id": "blade-cx-cerberus-flame-w",
+      "name": "Cerberus Flame W",
+      "series": "CX",
+      "subSeries": "Stock CX",
+      "cxParts": "Cerberus \u2022 Flame \u2022 Wheel",
+      "image": "parts/blade/cx-cerberus-flame-w.webp"
+    },
+    {
+      "id": "blade-cx-whale-flame-m",
+      "name": "Whale Flame M",
+      "series": "CX",
+      "subSeries": "Stock CX",
+      "cxParts": "Whale \u2022 Flame \u2022 Massive",
+      "image": "parts/blade/cx-whale-flame-m.webp"
+    },
+    {
+      "id": "blade-cx-sol-eclipse-d",
+      "name": "Sol Eclipse D",
+      "series": "CX",
+      "subSeries": "Stock CX",
+      "cxParts": "Sol \u2022 Eclipse \u2022 Dual",
+      "image": "parts/blade/cx-sol-eclipse-d.webp"
+    },
+    {
+      "id": "blade-cx-wolf-hunt-f",
+      "name": "Wolf Hunt F",
+      "series": "CX",
+      "subSeries": "Stock CX",
+      "cxParts": "Wolf \u2022 Hunt \u2022 Free",
+      "image": "parts/blade/cx-wolf-hunt-f.webp"
+    },
+    {
+      "id": "blade-cx-emperor-might-h",
+      "name": "Emperor Might H",
+      "series": "CX",
+      "subSeries": "Stock CX",
+      "cxParts": "Emperor \u2022 Might \u2022 Heavy",
+      "image": "parts/blade/cx-emperor-might-h.webp"
+    },
+    {
+      "id": "blade-cx-valkyrie-volt-s",
+      "name": "Valkyrie Volt S",
+      "series": "CX",
+      "subSeries": "Stock CX",
+      "cxParts": "Valkyrie \u2022 Volt \u2022 Slash",
+      "image": "parts/blade/cx-valkyrie-volt-s.webp"
+    },
+    {
+      "id": "blade-cx-leon-fang-t",
+      "name": "Leon Fang T",
+      "series": "CX",
+      "subSeries": "Stock CX",
+      "cxParts": "Leon \u2022 Fang \u2022 Turn",
+      "image": "parts/blade/cx-leon-fang-t.webp"
+    },
+    {
+      "id": "blade-cx-phoenix-flare-z",
+      "name": "Phoenix Flare Z",
+      "series": "CX",
+      "subSeries": "Stock CX",
+      "cxParts": "Phoenix \u2022 Flare \u2022 Zillion",
+      "image": "parts/blade/cx-phoenix-flare-z.webp"
+    },
+    {
+      "id": "blade-cx-bahamut-blitz-bk",
+      "name": "Bahamut Blitz BK",
+      "series": "CX",
+      "subSeries": "Expand",
+      "cxParts": "Bahamut \u2022 Blitz \u2022 Break \u2022 Knuckle",
+      "image": "parts/blade/cx-bahamut-blitz-bk.webp"
+    },
+    {
+      "id": "blade-cx-knight-fortress-gv",
+      "name": "Knight Fortress GV",
+      "series": "CX",
+      "subSeries": "Expand",
+      "cxParts": "Knight \u2022 Fortress \u2022 Guard \u2022 Vertical",
+      "image": "parts/blade/cx-knight-fortress-gv.webp"
+    },
+    {
+      "id": "blade-cx-ragna-rage-fe",
+      "name": "Ragna Rage FE",
+      "series": "CX",
+      "subSeries": "Expand",
+      "cxParts": "Ragna \u2022 Rage \u2022 Flow \u2022 Erase",
+      "image": "parts/blade/cx-ragna-rage-fe.webp"
+    },
+    {
+      "id": "blade-cx-unicorn-delta-po",
+      "name": "Unicorn Delta PO",
+      "series": "CX",
+      "subSeries": "Expand",
+      "cxParts": "Unicorn \u2022 Delta \u2022 Peak \u2022 Odd",
+      "image": "parts/blade/cx-unicorn-delta-po.webp"
+    },
+    {
+      "id": "blade-cx-brachio-whip-ow",
+      "name": "Brachio Whip OW",
+      "series": "CX",
+      "subSeries": "Expand",
+      "cxParts": "Brachio \u2022 Whip \u2022 O \u2022 Wheel",
+      "image": "parts/blade/cx-brachio-whip-ow.webp"
+    },
+    {
+      "id": "blade-cx-croco-tread-tq",
+      "name": "Croco Tread TQ",
+      "series": "CX",
+      "subSeries": "Expand",
+      "cxParts": "Croco \u2022 Tread \u2022 Tough \u2022 Quell",
+      "image": "parts/blade/cx-croco-tread-tq.webp"
+    },
+    {
+      "id": "blade-cx-phoenix-force-wh",
+      "name": "Phoenix Force WH",
+      "series": "CX",
+      "subSeries": "Expand",
+      "cxParts": "Phoenix \u2022 Force \u2022 Weight \u2022 Heavy",
+      "image": "parts/blade/cx-phoenix-force-wh.webp"
+    }
+  ],
+  "ratchets": [
+    {
+      "id": "ratchet-0-60",
+      "name": "0-60",
+      "simpleType": false,
+      "image": "parts/ratchet/0-60.webp"
+    },
+    {
+      "id": "ratchet-0-70",
+      "name": "0-70",
+      "simpleType": false,
+      "image": "parts/ratchet/0-70.webp"
+    },
+    {
+      "id": "ratchet-0-80",
+      "name": "0-80",
+      "simpleType": false,
+      "image": "parts/ratchet/0-80.webp"
+    },
+    {
+      "id": "ratchet-1-50",
+      "name": "1-50",
+      "simpleType": false,
+      "image": "parts/ratchet/1-50.webp"
+    },
+    {
+      "id": "ratchet-1-60",
+      "name": "1-60",
+      "simpleType": false,
+      "image": "parts/ratchet/1-60.webp"
+    },
+    {
+      "id": "ratchet-1-70",
+      "name": "1-70",
+      "simpleType": false,
+      "image": "parts/ratchet/1-70.webp"
+    },
+    {
+      "id": "ratchet-1-80",
+      "name": "1-80",
+      "simpleType": false,
+      "image": "parts/ratchet/1-80.webp"
+    },
+    {
+      "id": "ratchet-2-60",
+      "name": "2-60",
+      "simpleType": false,
+      "image": "parts/ratchet/2-60.webp"
+    },
+    {
+      "id": "ratchet-2-70",
+      "name": "2-70",
+      "simpleType": false,
+      "image": "parts/ratchet/2-70.webp"
+    },
+    {
+      "id": "ratchet-2-80",
+      "name": "2-80",
+      "simpleType": false,
+      "image": "parts/ratchet/2-80.webp"
+    },
+    {
+      "id": "ratchet-3-60",
+      "name": "3-60",
+      "simpleType": false,
+      "image": "parts/ratchet/3-60.webp"
+    },
+    {
+      "id": "ratchet-3-70",
+      "name": "3-70",
+      "simpleType": false,
+      "image": "parts/ratchet/3-70.webp"
+    },
+    {
+      "id": "ratchet-3-80",
+      "name": "3-80",
+      "simpleType": false,
+      "image": "parts/ratchet/3-80.webp"
+    },
+    {
+      "id": "ratchet-3-85",
+      "name": "3-85",
+      "simpleType": true,
+      "image": "parts/ratchet/3-85.webp"
+    },
+    {
+      "id": "ratchet-4-50",
+      "name": "4-50",
+      "simpleType": false,
+      "image": "parts/ratchet/4-50.webp"
+    },
+    {
+      "id": "ratchet-4-55",
+      "name": "4-55",
+      "simpleType": true,
+      "image": "parts/ratchet/4-55.webp"
+    },
+    {
+      "id": "ratchet-4-60",
+      "name": "4-60",
+      "simpleType": false,
+      "image": "parts/ratchet/4-60.webp"
+    },
+    {
+      "id": "ratchet-4-70",
+      "name": "4-70",
+      "simpleType": false,
+      "image": "parts/ratchet/4-70.webp"
+    },
+    {
+      "id": "ratchet-4-80",
+      "name": "4-80",
+      "simpleType": false,
+      "image": "parts/ratchet/4-80.webp"
+    },
+    {
+      "id": "ratchet-5-50",
+      "name": "5-50",
+      "simpleType": false,
+      "image": "parts/ratchet/5-50.webp"
+    },
+    {
+      "id": "ratchet-5-60",
+      "name": "5-60",
+      "simpleType": false,
+      "image": "parts/ratchet/5-60.webp"
+    },
+    {
+      "id": "ratchet-5-70",
+      "name": "5-70",
+      "simpleType": false,
+      "image": "parts/ratchet/5-70.webp"
+    },
+    {
+      "id": "ratchet-5-80",
+      "name": "5-80",
+      "simpleType": false,
+      "image": "parts/ratchet/5-80.webp"
+    },
+    {
+      "id": "ratchet-6-60",
+      "name": "6-60",
+      "simpleType": false,
+      "image": "parts/ratchet/6-60.webp"
+    },
+    {
+      "id": "ratchet-6-70",
+      "name": "6-70",
+      "simpleType": false,
+      "image": "parts/ratchet/6-70.webp"
+    },
+    {
+      "id": "ratchet-6-80",
+      "name": "6-80",
+      "simpleType": false,
+      "image": "parts/ratchet/6-80.webp"
+    },
+    {
+      "id": "ratchet-7-55",
+      "name": "7-55",
+      "simpleType": false,
+      "image": "parts/ratchet/7-55.webp"
+    },
+    {
+      "id": "ratchet-7-60",
+      "name": "7-60",
+      "simpleType": false,
+      "image": "parts/ratchet/7-60.webp"
+    },
+    {
+      "id": "ratchet-7-70",
+      "name": "7-70",
+      "simpleType": false,
+      "image": "parts/ratchet/7-70.webp"
+    },
+    {
+      "id": "ratchet-7-80",
+      "name": "7-80",
+      "simpleType": false,
+      "image": "parts/ratchet/7-80.webp"
+    },
+    {
+      "id": "ratchet-8-70",
+      "name": "8-70",
+      "simpleType": false,
+      "image": "parts/ratchet/8-70.webp"
+    },
+    {
+      "id": "ratchet-8-80",
+      "name": "8-80",
+      "simpleType": false,
+      "image": "parts/ratchet/8-80.webp"
+    },
+    {
+      "id": "ratchet-9-60",
+      "name": "9-60",
+      "simpleType": false,
+      "image": "parts/ratchet/9-60.webp"
+    },
+    {
+      "id": "ratchet-9-65",
+      "name": "9-65",
+      "simpleType": true,
+      "image": "parts/ratchet/9-65.webp"
+    },
+    {
+      "id": "ratchet-9-70",
+      "name": "9-70",
+      "simpleType": false,
+      "image": "parts/ratchet/9-70.webp"
+    },
+    {
+      "id": "ratchet-9-80",
+      "name": "9-80",
+      "simpleType": false,
+      "image": "parts/ratchet/9-80.webp"
+    },
+    {
+      "id": "ratchet-m-65",
+      "name": "M-65",
+      "simpleType": true,
+      "image": "parts/ratchet/m-65.webp"
+    },
+    {
+      "id": "ratchet-m-85",
+      "name": "M-85",
+      "simpleType": true,
+      "image": "parts/ratchet/m-85.webp"
+    }
+  ],
+  "bits": [
+    {
+      "id": "bit-accel-a",
+      "name": "Accel (A)",
+      "shortName": "Accel",
+      "code": "A",
+      "isFused": false,
+      "image": "parts/bit/accel-a.webp"
+    },
+    {
+      "id": "bit-ball-b",
+      "name": "Ball (B)",
+      "shortName": "Ball",
+      "code": "B",
+      "isFused": false,
+      "image": "parts/bit/ball-b.webp"
+    },
+    {
+      "id": "bit-bound-spike-bs",
+      "name": "Bound Spike (BS)",
+      "shortName": "Bound Spike",
+      "code": "BS",
+      "isFused": false,
+      "image": "parts/bit/bound-spike-bs.webp"
+    },
+    {
+      "id": "bit-cyclone-c",
+      "name": "Cyclone (C)",
+      "shortName": "Cyclone",
+      "code": "C",
+      "isFused": false,
+      "image": "parts/bit/cyclone-c.webp"
+    },
+    {
+      "id": "bit-disk-ball-db",
+      "name": "Disk Ball (DB)",
+      "shortName": "Disk Ball",
+      "code": "DB",
+      "isFused": false,
+      "image": "parts/bit/disk-ball-db.webp"
+    },
+    {
+      "id": "bit-disk-spike-ds",
+      "name": "Disk Spike (DS)",
+      "shortName": "Disk Spike",
+      "code": "DS",
+      "isFused": false,
+      "image": "parts/bit/disk-spike-ds.webp"
+    },
+    {
+      "id": "bit-dot-d",
+      "name": "Dot (D)",
+      "shortName": "Dot",
+      "code": "D",
+      "isFused": false,
+      "image": "parts/bit/dot-d.webp"
+    },
+    {
+      "id": "bit-elevate-e",
+      "name": "Elevate (E)",
+      "shortName": "Elevate",
+      "code": "E",
+      "isFused": false,
+      "image": "parts/bit/elevate-e.webp"
+    },
+    {
+      "id": "bit-flat-f",
+      "name": "Flat (F)",
+      "shortName": "Flat",
+      "code": "F",
+      "isFused": false,
+      "image": "parts/bit/flat-f.webp"
+    },
+    {
+      "id": "bit-free-ball-fb",
+      "name": "Free Ball (FB)",
+      "shortName": "Free Ball",
+      "code": "FB",
+      "isFused": false,
+      "image": "parts/bit/free-ball-fb.webp"
+    },
+    {
+      "id": "bit-free-flat-ff",
+      "name": "Free Flat (FF)",
+      "shortName": "Free Flat",
+      "code": "FF",
+      "isFused": false,
+      "image": "parts/bit/free-flat-ff.webp"
+    },
+    {
+      "id": "bit-fused-op",
+      "name": "Operate (Op)",
+      "shortName": "Operate",
+      "code": "Op",
+      "isFused": true,
+      "image": "parts/bit/fused-op.webp"
+    },
+    {
+      "id": "bit-fused-tr",
+      "name": "Turbo (Tr)",
+      "shortName": "Turbo",
+      "code": "Tr",
+      "isFused": true,
+      "image": "parts/bit/fused-tr.webp"
+    },
+    {
+      "id": "bit-gear-needle-gn",
+      "name": "Gear Needle (GN)",
+      "shortName": "Gear Needle",
+      "code": "GN",
+      "isFused": false,
+      "image": "parts/bit/gear-needle-gn.webp"
+    },
+    {
+      "id": "bit-glide-g",
+      "name": "Glide (G)",
+      "shortName": "Glide",
+      "code": "G",
+      "isFused": false,
+      "image": "parts/bit/glide-g.webp"
+    },
+    {
+      "id": "bit-glide-ball-gb",
+      "name": "Glide Ball (GB)",
+      "shortName": "Glide Ball",
+      "code": "GB",
+      "isFused": false,
+      "image": "parts/bit/glide-ball-gb.webp"
+    },
+    {
+      "id": "bit-glide-flat-gf",
+      "name": "Glide Flat (GF)",
+      "shortName": "Glide Flat",
+      "code": "GF",
+      "isFused": false,
+      "image": "parts/bit/glide-flat-gf.webp"
+    },
+    {
+      "id": "bit-glide-point-gp",
+      "name": "Glide Point (GP)",
+      "shortName": "Glide Point",
+      "code": "GP",
+      "isFused": false,
+      "image": "parts/bit/glide-point-gp.webp"
+    },
+    {
+      "id": "bit-glide-rush-gr",
+      "name": "Glide Rush (GR)",
+      "shortName": "Glide Rush",
+      "code": "GR",
+      "isFused": false,
+      "image": "parts/bit/glide-rush-gr.webp"
+    },
+    {
+      "id": "bit-glide-unite-gu",
+      "name": "Glide Unite (GU)",
+      "shortName": "Glide Unite",
+      "code": "GU",
+      "isFused": false,
+      "image": "parts/bit/glide-unite-gu.webp"
+    },
+    {
+      "id": "bit-hexa-h",
+      "name": "Hexa (H)",
+      "shortName": "Hexa",
+      "code": "H",
+      "isFused": false,
+      "image": "parts/bit/hexa-h.webp"
+    },
+    {
+      "id": "bit-high-needle-hn",
+      "name": "High Needle (HN)",
+      "shortName": "High Needle",
+      "code": "HN",
+      "isFused": false,
+      "image": "parts/bit/high-needle-hn.webp"
+    },
+    {
+      "id": "bit-high-taper-ht",
+      "name": "High Taper (HT)",
+      "shortName": "High Taper",
+      "code": "HT",
+      "isFused": false,
+      "image": "parts/bit/high-taper-ht.webp"
+    },
+    {
+      "id": "bit-ignition-i",
+      "name": "Ignition (I)",
+      "shortName": "Ignition",
+      "code": "I",
+      "isFused": false,
+      "image": "parts/bit/ignition-i.webp"
+    },
+    {
+      "id": "bit-jolt-j",
+      "name": "Jolt (J)",
+      "shortName": "Jolt",
+      "code": "J",
+      "isFused": false,
+      "image": "parts/bit/jolt-j.webp"
+    },
+    {
+      "id": "bit-kick-k",
+      "name": "Kick (K)",
+      "shortName": "Kick",
+      "code": "K",
+      "isFused": false,
+      "image": "parts/bit/kick-k.webp"
+    },
+    {
+      "id": "bit-level-l",
+      "name": "Level (L)",
+      "shortName": "Level",
+      "code": "L",
+      "isFused": false,
+      "image": "parts/bit/level-l.webp"
+    },
+    {
+      "id": "bit-low-cyclone-lc",
+      "name": "Low Cyclone (LC)",
+      "shortName": "Low Cyclone",
+      "code": "LC",
+      "isFused": false,
+      "image": "parts/bit/low-cyclone-lc.webp"
+    },
+    {
+      "id": "bit-low-flat-lf",
+      "name": "Low Flat (LF)",
+      "shortName": "Low Flat",
+      "code": "LF",
+      "isFused": false,
+      "image": "parts/bit/low-flat-lf.webp"
+    },
+    {
+      "id": "bit-low-orb-lo",
+      "name": "Low Orb (LO)",
+      "shortName": "Low Orb",
+      "code": "LO",
+      "isFused": false,
+      "image": "parts/bit/low-orb-lo.webp"
+    },
+    {
+      "id": "bit-low-point-lp",
+      "name": "Low Point (LP)",
+      "shortName": "Low Point",
+      "code": "LP",
+      "isFused": false,
+      "image": "parts/bit/low-point-lp.webp"
+    },
+    {
+      "id": "bit-low-rush-lr",
+      "name": "Low Rush (LR)",
+      "shortName": "Low Rush",
+      "code": "LR",
+      "isFused": false,
+      "image": "parts/bit/low-rush-lr.webp"
+    },
+    {
+      "id": "bit-merge-m",
+      "name": "Merge (M)",
+      "shortName": "Merge",
+      "code": "M",
+      "isFused": false,
+      "image": "parts/bit/merge-m.webp"
+    },
+    {
+      "id": "bit-metal-needle-mn",
+      "name": "Metal Needle (MN)",
+      "shortName": "Metal Needle",
+      "code": "MN",
+      "isFused": false,
+      "image": "parts/bit/metal-needle-mn.webp"
+    },
+    {
+      "id": "bit-metal-orb-mo",
+      "name": "Metal Orb (MO)",
+      "shortName": "Metal Orb",
+      "code": "MO",
+      "isFused": false,
+      "image": "parts/bit/metal-orb-mo.webp"
+    },
+    {
+      "id": "bit-metal-taper-mt",
+      "name": "Metal Taper (MT)",
+      "shortName": "Metal Taper",
+      "code": "MT",
+      "isFused": false,
+      "image": "parts/bit/metal-taper-mt.webp"
+    },
+    {
+      "id": "bit-narrow-nr",
+      "name": "Narrow (Nr)",
+      "shortName": "Narrow",
+      "code": "Nr",
+      "isFused": false,
+      "image": "parts/bit/narrow-nr.webp"
+    },
+    {
+      "id": "bit-needle-n",
+      "name": "Needle (N)",
+      "shortName": "Needle",
+      "code": "N",
+      "isFused": false,
+      "image": "parts/bit/needle-n.webp"
+    },
+    {
+      "id": "bit-orb-o",
+      "name": "Orb (O)",
+      "shortName": "Orb",
+      "code": "O",
+      "isFused": false,
+      "image": "parts/bit/orb-o.webp"
+    },
+    {
+      "id": "bit-point-p",
+      "name": "Point (P)",
+      "shortName": "Point",
+      "code": "P",
+      "isFused": false,
+      "image": "parts/bit/point-p.webp"
+    },
+    {
+      "id": "bit-quake-q",
+      "name": "Quake (Q)",
+      "shortName": "Quake",
+      "code": "Q",
+      "isFused": false,
+      "image": "parts/bit/quake-q.webp"
+    },
+    {
+      "id": "bit-rubber-accel-ra",
+      "name": "Rubber Accel (RA)",
+      "shortName": "Rubber Accel",
+      "code": "RA",
+      "isFused": false,
+      "image": "parts/bit/rubber-accel-ra.webp"
+    },
+    {
+      "id": "bit-rush-r",
+      "name": "Rush (R)",
+      "shortName": "Rush",
+      "code": "R",
+      "isFused": false,
+      "image": "parts/bit/rush-r.webp"
+    },
+    {
+      "id": "bit-spike-s",
+      "name": "Spike (S)",
+      "shortName": "Spike",
+      "code": "S",
+      "isFused": false,
+      "image": "parts/bit/spike-s.webp"
+    },
+    {
+      "id": "bit-taper-t",
+      "name": "Taper (T)",
+      "shortName": "Taper",
+      "code": "T",
+      "isFused": false,
+      "image": "parts/bit/taper-t.webp"
+    },
+    {
+      "id": "bit-taper-kick-tk",
+      "name": "Taper Kick (TK)",
+      "shortName": "Taper Kick",
+      "code": "TK",
+      "isFused": false,
+      "image": "parts/bit/taper-kick-tk.webp"
+    },
+    {
+      "id": "bit-taper-point-tp",
+      "name": "Taper Point (TP)",
+      "shortName": "Taper Point",
+      "code": "TP",
+      "isFused": false,
+      "image": "parts/bit/taper-point-tp.webp"
+    },
+    {
+      "id": "bit-under-flat-uf",
+      "name": "Under Flat (UF)",
+      "shortName": "Under Flat",
+      "code": "UF",
+      "isFused": false,
+      "image": "parts/bit/under-flat-uf.webp"
+    },
+    {
+      "id": "bit-under-needle-un",
+      "name": "Under Needle (UN)",
+      "shortName": "Under Needle",
+      "code": "UN",
+      "isFused": false,
+      "image": "parts/bit/under-needle-un.webp"
+    },
+    {
+      "id": "bit-unite-u",
+      "name": "Unite (U)",
+      "shortName": "Unite",
+      "code": "U",
+      "isFused": false,
+      "image": "parts/bit/unite-u.webp"
+    },
+    {
+      "id": "bit-vortex-v",
+      "name": "Vortex (V)",
+      "shortName": "Vortex",
+      "code": "V",
+      "isFused": false,
+      "image": "parts/bit/vortex-v.webp"
+    },
+    {
+      "id": "bit-wall-ball-wb",
+      "name": "Wall Ball (WB)",
+      "shortName": "Wall Ball",
+      "code": "WB",
+      "isFused": false,
+      "image": "parts/bit/wall-ball-wb.webp"
+    },
+    {
+      "id": "bit-wall-wedge-ww",
+      "name": "Wall Wedge (WW)",
+      "shortName": "Wall Wedge",
+      "code": "WW",
+      "isFused": false,
+      "image": "parts/bit/wall-wedge-ww.webp"
+    },
+    {
+      "id": "bit-wedge-w",
+      "name": "Wedge (W)",
+      "shortName": "Wedge",
+      "code": "W",
+      "isFused": false,
+      "image": "parts/bit/wedge-w.webp"
+    },
+    {
+      "id": "bit-yielding-y",
+      "name": "Yielding (Y)",
+      "shortName": "Yielding",
+      "code": "Y",
+      "isFused": false,
+      "image": "parts/bit/yielding-y.webp"
+    },
+    {
+      "id": "bit-zap-z",
+      "name": "Zap (Z)",
+      "shortName": "Zap",
+      "code": "Z",
+      "isFused": false,
+      "image": "parts/bit/zap-z.webp"
+    }
+  ]
+}
