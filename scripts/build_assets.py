@@ -15,11 +15,15 @@ WEBP_QUALITY = 86
 
 UX_BLADES = {
     "Aero Pegasus",
+    "Bison Burrow",
+    "Bullet Griffon",
     "Clock Mirage",
     "Dran Buster",
     "Ghost Circle",
+    "Glory Valkyrie",
     "Golem Rock",
     "Hells Hammer",
+    "Hells Nether",
     "Impact Drake",
     "Knight Mail",
     "Leon Crest",
@@ -34,6 +38,12 @@ UX_BLADES = {
     "Silver Wolf",
     "Wizard Rod",
     "Wyvern Hover",
+}
+
+RATCHET_INTEGRATED_BLADES = {
+    "Bullet Griffon",
+    "Glory Valkyrie",
+    "Hells Nether",
 }
 
 COLLAB_BLADES = {
@@ -380,7 +390,7 @@ def main():
             sub_series = "Collab"
         elif name in UX_BLADES:
             series = "UX"
-            sub_series = None
+            sub_series = "Expand" if name in RATCHET_INTEGRATED_BLADES else None
         else:
             series = "BX"
             sub_series = "X-Over" if name in XOVER_BLADES else None
@@ -400,6 +410,8 @@ def main():
             entry["subSeries"] = sub_series
         if name == "Clock Mirage":
             entry["simpleRatchetOnly"] = True
+        if name in RATCHET_INTEGRATED_BLADES:
+            entry["ratchetIntegrated"] = True
         blades.append(entry)
 
     # 2. Process CX stock blade combos

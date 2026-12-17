@@ -29,9 +29,14 @@ export function rollSingleCombo(
   locks: LockState,
   usedIds?: { blades: Set<string>; ratchets: Set<string>; bits: Set<string> }
 ): ComboResult {
-  const bladePool = getFilteredBlades(catalog, selectedSeries).filter(
+  let bladePool = getFilteredBlades(catalog, selectedSeries).filter(
     (b) => !usedIds || !usedIds.blades.has(b.id)
   );
+  // If user locked a separate ratchet or a fused bit, avoid ratchet-integrated blades
+  if ((locks.ratchet && current?.ratchet) || (locks.bit && current?.bit.isFused)) {
+    const compat = bladePool.filter((b) => !b.ratchetIntegrated);
+    if (compat.length > 0) bladePool = compat;
+  }
   const effectiveBladePool = bladePool.length > 0 ? bladePool : getFilteredBlades(catalog, selectedSeries);
 
   const blade =
@@ -39,24 +44,25 @@ export function rollSingleCombo(
       ? current.blade
       : pickRandom(effectiveBladePool, current?.blade.id);
 
-  // Determine valid bits: if ratchet is locked to a real ratchet, exclude fused bits
+  // Determine valid bits: exclude fused bits if ratchet is locked, blade is simple-ratchet-only, or blade has a built-in ratchet
   let bitPool = catalog.bits.filter((b) => !usedIds || !usedIds.bits.has(b.id));
-  if (locks.ratchet && current?.ratchet) {
+  if ((locks.ratchet && current?.ratchet) || blade.simpleRatchetOnly || blade.ratchetIntegrated) {
     bitPool = bitPool.filter((b) => !b.isFused);
   }
-  if (blade.simpleRatchetOnly) {
-    bitPool = bitPool.filter((b) => !b.isFused);
+  if (bitPool.length === 0) {
+    bitPool = blade.ratchetIntegrated || blade.simpleRatchetOnly
+      ? catalog.bits.filter((b) => !b.isFused)
+      : catalog.bits;
   }
-  if (bitPool.length === 0) bitPool = catalog.bits;
 
   const bit =
-    locks.bit && current
+    locks.bit && current && !(blade.ratchetIntegrated && current.bit.isFused)
       ? current.bit
       : pickRandom(bitPool, current?.bit.id);
 
   // Determine valid ratchet
   let ratchet: RatchetPart | null;
-  if (bit.isFused) {
+  if (blade.ratchetIntegrated || bit.isFused) {
     ratchet = null;
   } else {
     let ratchetPool = catalog.ratchets.filter((r) => !usedIds || !usedIds.ratchets.has(r.id));

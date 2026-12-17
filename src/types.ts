@@ -7,6 +7,7 @@ export interface BladePart {
   subSeries?: string;
   cxParts?: string;
   simpleRatchetOnly?: boolean;
+  ratchetIntegrated?: boolean;
   image: string;
 }
 

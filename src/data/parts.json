@@ -15,7 +15,7 @@
     {
       "id": "blade-bison-burrow",
       "name": "Bison Burrow",
-      "series": "BX",
+      "series": "UX",
       "image": "parts/blade/bison-burrow.webp"
     },
     {
@@ -27,8 +27,10 @@
     {
       "id": "blade-bullet-griffon",
       "name": "Bullet Griffon",
-      "series": "BX",
-      "image": "parts/blade/bullet-griffon.webp"
+      "series": "UX",
+      "image": "parts/blade/bullet-griffon.webp",
+      "subSeries": "Expand",
+      "ratchetIntegrated": true
     },
     {
       "id": "blade-bumblebee",
@@ -163,8 +165,10 @@
     {
       "id": "blade-glory-valkyrie",
       "name": "Glory Valkyrie",
-      "series": "BX",
-      "image": "parts/blade/glory-valkyrie.webp"
+      "series": "UX",
+      "image": "parts/blade/glory-valkyrie.webp",
+      "subSeries": "Expand",
+      "ratchetIntegrated": true
     },
     {
       "id": "blade-goat-tackle",
@@ -213,8 +217,10 @@
     {
       "id": "blade-hells-nether",
       "name": "Hells Nether",
-      "series": "BX",
-      "image": "parts/blade/hells-nether.webp"
+      "series": "UX",
+      "image": "parts/blade/hells-nether.webp",
+      "subSeries": "Expand",
+      "ratchetIntegrated": true
     },
     {
       "id": "blade-hells-scythe-2-0",

@@ -90,7 +90,13 @@ export function DeckCard({
             )}
           </div>
           <span className="deck-part-label">RATCHET</span>
-          <span className="deck-part-name">{combo.ratchet ? combo.ratchet.name : 'Fused'}</span>
+          <span className="deck-part-name">
+            {combo.ratchet
+              ? combo.ratchet.name
+              : combo.blade.ratchetIntegrated
+              ? 'Built-in'
+              : 'Fused'}
+          </span>
         </div>
 
         <div className="deck-part">

@@ -469,7 +469,20 @@ export function App() {
                     slotType="ratchet"
                     label="RATCHET"
                     item={displaySingle.ratchet}
-                    integratedWith={displaySingle.bit.isFused ? displaySingle.bit.name : undefined}
+                    integratedLabel={
+                      displaySingle.blade.ratchetIntegrated
+                        ? 'Built-in'
+                        : displaySingle.bit.isFused
+                        ? 'Integrated'
+                        : undefined
+                    }
+                    integratedSubtext={
+                      displaySingle.blade.ratchetIntegrated
+                        ? `Built into ${displaySingle.blade.name}`
+                        : displaySingle.bit.isFused
+                        ? `Fused with ${displaySingle.bit.name}`
+                        : undefined
+                    }
                     isSpinning={slotSpinning.ratchet}
                     justLocked={slotJustLocked.ratchet}
                     isLocked={locks.ratchet}

@@ -11,7 +11,8 @@ interface SlotReelProps {
   justLocked: boolean;
   isLocked: boolean;
   onToggleLock: () => void;
-  integratedWith?: string;
+  integratedLabel?: string;
+  integratedSubtext?: string;
 }
 
 export function SlotReel({
@@ -22,7 +23,8 @@ export function SlotReel({
   justLocked,
   isLocked,
   onToggleLock,
-  integratedWith,
+  integratedLabel,
+  integratedSubtext,
 }: SlotReelProps) {
   const isBlade = slotType === 'blade';
   const bladeItem = isBlade && item ? (item as BladePart) : null;
@@ -47,9 +49,7 @@ export function SlotReel({
     ? slotType === 'bit'
       ? (item as BitPart).name
       : item.name
-    : integratedWith
-    ? 'Integrated'
-    : '—';
+    : integratedLabel ?? '—';
 
   return (
     <motion.button
@@ -149,7 +149,7 @@ export function SlotReel({
               className="slot-integrated"
             >
               <Link2 size={26} />
-              <span>Fused with {integratedWith}</span>
+              <span>{integratedSubtext ?? 'Integrated Ratchet'}</span>
             </motion.div>
           )}
         </AnimatePresence>
@@ -171,6 +171,9 @@ export function SlotReel({
         )}
         {bladeItem?.simpleRatchetOnly && (
           <div className="slot-subtext slot-subtext--warn">Simple-Type Ratchet Only</div>
+        )}
+        {bladeItem?.ratchetIntegrated && (
+          <div className="slot-subtext slot-subtext--warn">Ratchet-Integrated Blade (No Separate Ratchet)</div>
         )}
       </div>
     </motion.button>
